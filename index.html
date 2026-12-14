@@ -6,7 +6,8 @@
     <title>DanceSimul 댄스 시뮬레이션</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-  <script>if(/KAKAOTALK/i.test(navigator.userAgent)){location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);}</script>
+  <script>try{if(navigator.audioSession)navigator.audioSession.type="playback";}catch(e){}</script>
+<script>if(/KAKAOTALK/i.test(navigator.userAgent)){location.href="kakaotalk://web/openExternal?url="+encodeURIComponent(location.href);}</script>
 <meta name="robots" content="noindex">
     <style>html,body,canvas{touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;}</style>
 </head>
@@ -60,13 +61,13 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/62496ef17fb6ddf0b6800b8504470b4a.loader.js";
+      var loaderUrl = buildUrl + "/4e3d753f3600fef2d4e713f86b7dcd5b.loader.js";
       var config = {
         autoSyncPersistentDataPath: true,
         arguments: [],
-        dataUrl: buildUrl + "/753f79794eafbd65f0f6be1f8249f390.data.unityweb",
-        frameworkUrl: buildUrl + "/536965143a32d9b9a10f8b3df43411ba.framework.js.unityweb",
-        codeUrl: buildUrl + "/41e14fbdc4abfad39900391d838a6150.wasm.unityweb",
+        dataUrl: buildUrl + "/7ddb533a9f626469d1787cd0c37ababa.data.unityweb",
+        frameworkUrl: buildUrl + "/e62b6f3c5e3b44a7872399013da04f54.framework.js.unityweb",
+        codeUrl: buildUrl + "/964c24b1dc26d61e46c17aa87cf74557.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
