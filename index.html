@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
     <title>DanceSimul 댄스 시뮬레이션</title>
-    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    
     <link rel="stylesheet" href="TemplateData/style.css">
   <script>addEventListener("wheel",function(e){if(e.ctrlKey||e.metaKey)e.preventDefault();},{passive:false});["gesturestart","gesturechange"].forEach(function(n){document.addEventListener(n,function(e){e.preventDefault();},{passive:false});});</script>
 <script>try{if(navigator.audioSession)navigator.audioSession.type="playback";}catch(e){}</script>
@@ -12,6 +12,9 @@
 <meta name="robots" content="noindex">
     <style>html,body,canvas{touch-action:none;overscroll-behavior:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;}</style>
 <style id="dsw-fill">html,body{width:100%;height:100%;margin:0;padding:0;overflow:hidden;background:#000}#unity-container,#unity-container.unity-desktop,#unity-container.unity-mobile{position:fixed;left:0;top:0;width:100vw;height:100vh;height:100dvh;transform:none}#unity-fullscreen-container{width:100%!important;height:100%!important}#unity-canvas{background:#000}#unity-footer{display:none}</style>
+<style id="dsw-loading">#unity-canvas{background:#040405!important}#unity-loading-container{backdrop-filter:none;-webkit-backdrop-filter:none;background:#040405}#unity-logo{width:112px;height:112px;margin:0 auto;border-radius:26px;background:url('TemplateData/app-icon-192.png') center/cover no-repeat}#unity-progress-bar-empty{width:180px;height:6px;margin:28px auto 0;border-radius:3px;overflow:hidden;background:#27272f}#unity-progress-bar-full{height:6px;margin:0;border-radius:3px;background:#f54a73;transition:width .2s}</style>
+<link rel="apple-touch-icon" href="TemplateData/app-icon-180.png">
+<link rel="icon" type="image/png" href="TemplateData/app-icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
@@ -69,13 +72,13 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/a8d4f72fd70c674dce59f4f1c55d4ba6.loader.js";
+      var loaderUrl = buildUrl + "/2ddb2b28b5ba11ae1c9474cf9fa019b8.loader.js";
       var config = {
         autoSyncPersistentDataPath: true,
         arguments: [],
-        dataUrl: buildUrl + "/3e803d5eeea3e8103688bc5c6d01227e.data.unityweb",
-        frameworkUrl: buildUrl + "/9598b50b3a0c11b5844bb0b833ec8089.framework.js.unityweb",
-        codeUrl: buildUrl + "/48047cc99c14e0bcd5c9c65261bc95d6.wasm.unityweb",
+        dataUrl: buildUrl + "/56704317f6bb31a0f0324316939905b4.data.unityweb",
+        frameworkUrl: buildUrl + "/9c0a9b73272321feee51eabe1f73d0b8.framework.js.unityweb",
+        codeUrl: buildUrl + "/30ee6b8ef1db11a4454c8bc9037f3b4b.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
 
         // If you have a custom web site structure, or want to place multiple Unity build instances on the same page,
