@@ -2,7 +2,7 @@
 - 출처: https://github.com/facebookresearch/MHR 릴리스 v1.2.2 `mhr-assets-v1-lod3.zip`. Apache License 2.0 (`LICENSE.txt`를 늘 같이 둔다).
 - `Resources/DanceSimul/meta_body.bytes`(앱 빌드에 들어간다)는 원본을 바꾼 것이다: 4,899점 몸 모양·삼각형·뼈 가중치만 남기고 Unity 축(왼손, 미터)으로 바꿨다. 표정·자세 보정·체형 값은 없다.
 - `Resources/DanceSimul/meta_outfit.bytes`(앱 빌드에 들어간다): 위 몸의 둘레를 재서 DanceSimul이 만든 티·바지. 밖에서 받은 옷은 없다.
-- `Resources/DanceSimul/meta_female.bytes`(앱 빌드에 들어간다): MHR의 체형 값과 뼈 길이 값을 여자 치수에 맞춰 DanceSimul이 만든 몸. 사용자 정보는 없다.
+- `Resources/DanceSimul/meta_female.bytes`, `meta_male.bytes`(앱 빌드에 들어간다): MHR의 체형 값과 뼈 길이 값을 앱이 정한 여자·남자 치수에 맞춰 DanceSimul이 만든 몸. 특정한 사람이나 사용자 정보는 없다.
 - 춤 파일(`.metadance`)에는 사람의 체형과 춤이 들어 있으므로 저장소와 웹에 올리지 않는다.
 
 
